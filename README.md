@@ -1,4 +1,4 @@
-# Домашнее задание "Trello" (ahj6-1)
+# Домашнее задание "Trello"
 
 [![Build status](https://github.com/ksanr/ahj6-1/actions/workflows/deploy.yml/badge.svg)](https://github.com/ksanr/ahj6-1/actions)
 
